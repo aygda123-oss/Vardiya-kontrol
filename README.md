@@ -1,1 +1,0 @@
-# Vardiya-kontrol
